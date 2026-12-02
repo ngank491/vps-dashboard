@@ -10,6 +10,19 @@ Dashboard nhỏ gọn để theo dõi một VPS Linux: tài nguyên, dịch vụ
 - **Giao diện hai ngôn ngữ**: Tiếng Việt và English, chuyển bằng nút **VI | EN** (mặc định theo ngôn ngữ trình duyệt, nhớ lựa chọn cho lần sau).
 - Chạy tốt trên **CentOS 7** (Python 3.6, systemd 219, kernel 3.10) và các bản mới hơn có firewalld.
 
+## Ảnh chụp màn hình
+
+<sub>Dữ liệu minh hoạ; địa chỉ IP thuộc dải dành cho tài liệu (RFC 5737).</sub>
+
+<p align="center"><img src="docs/screenshots/tong-quan.png" alt="Tài nguyên, cổng mở ra Internet, chứng chỉ HTTPS, dịch vụ"><br><sub>Tài nguyên, cổng mở ra Internet, chứng chỉ HTTPS, dịch vụ</sub></p>
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/tan-cong.png" alt="Lưu lượng tấn công, IP dò proxy, IP quét cổng (có nút chặn)"><br><sub>Lưu lượng tấn công, IP dò proxy, IP quét cổng (có nút chặn)</sub></td>
+<td width="50%"><img src="docs/screenshots/tong-quan-toi.png" alt="Giao diện tối"><br><sub>Giao diện tối</sub></td>
+</tr>
+</table>
+
 ## Tính năng
 
 | Mục | Nội dung |

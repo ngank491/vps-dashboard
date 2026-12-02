@@ -10,6 +10,19 @@ A small dashboard for watching a Linux VPS: resources, services, connections, **
 - **Two languages in the UI**: English and Tiếng Việt, switched with the **VI | EN** buttons (follows the browser language by default and remembers your choice).
 - Runs well on **CentOS 7** (Python 3.6, systemd 219, kernel 3.10) and newer firewalld-based distros.
 
+## Screenshots
+
+<sub>Sample data; IP addresses are from documentation ranges (RFC 5737).</sub>
+
+<p align="center"><img src="docs/screenshots/tong-quan.png" alt="Resources, Internet-facing ports, HTTPS certificates, services"><br><sub>Resources, Internet-facing ports, HTTPS certificates, services</sub></p>
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/tan-cong.png" alt="Attack traffic, proxy brute-force IPs, top scanners (with block buttons)"><br><sub>Attack traffic, proxy brute-force IPs, top scanners (with block buttons)</sub></td>
+<td width="50%"><img src="docs/screenshots/tong-quan-toi.png" alt="Dark theme"><br><sub>Dark theme</sub></td>
+</tr>
+</table>
+
 ## Features
 
 | Section | What it shows |
